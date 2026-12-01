@@ -1,0 +1,1023 @@
+{
+  "total": 127,
+  "ok": 40,
+  "failed": 87,
+  "results": [
+    {
+      "id": "niddk-4-steps-diabetes",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
+      "filename": "niddk-4-steps-diabetes.pdf",
+      "status": "downloaded",
+      "bytes": 4491260,
+      "error": null
+    },
+    {
+      "id": "niddk-eating-diabetes",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/Eating_Diabetes_508.pdf",
+      "filename": "niddk-eating-diabetes.pdf",
+      "status": "downloaded",
+      "bytes": 987110,
+      "error": null
+    },
+    {
+      "id": "niddk-diabetes-abcs",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/Diabetes_ABCs_508.pdf",
+      "filename": "niddk-diabetes-abcs.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-hypoglycemia",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/hypoglycemia_508.pdf",
+      "filename": "niddk-hypoglycemia.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-diabetes-kidney",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/Diabetes_Kidney_Disease_508.pdf",
+      "filename": "niddk-diabetes-kidney.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-prevent-diabetes",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/riskfortype2diabetes_508.pdf",
+      "filename": "niddk-prevent-diabetes.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-insulin",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/insulin_resistance_508.pdf",
+      "filename": "niddk-insulin.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-diabetes-eye",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/diabetic_eye_disease_508.pdf",
+      "filename": "niddk-diabetes-eye.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-diabetes-nerves",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/neuropathy_508.pdf",
+      "filename": "niddk-diabetes-nerves.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-gestational",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/gestational_diabetes_508.pdf",
+      "filename": "niddk-gestational.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-digestive-system",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/Digestive_System_508.pdf",
+      "filename": "niddk-digestive-system.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-diarrhea",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/wintkadiarrhea_508.pdf",
+      "filename": "niddk-diarrhea.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-lactose",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/lactoseintolerance_508.pdf",
+      "filename": "niddk-lactose.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-gerd",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/gerd_adults_508.pdf",
+      "filename": "niddk-gerd.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-constipation",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/Constipation_508.pdf",
+      "filename": "niddk-constipation.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-ibs",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/ibs_508.pdf",
+      "filename": "niddk-ibs.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-celiac",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/celiac_508.pdf",
+      "filename": "niddk-celiac.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-crohns",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/crohns_508.pdf",
+      "filename": "niddk-crohns.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-ulcerative-colitis",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/ulcerative_colitis_508.pdf",
+      "filename": "niddk-ulcerative-colitis.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-gallstones",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/gallstones_508.pdf",
+      "filename": "niddk-gallstones.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-hepatitis-c",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/hepc_508.pdf",
+      "filename": "niddk-hepatitis-c.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-cirrhosis",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/cirrhosis_508.pdf",
+      "filename": "niddk-cirrhosis.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-pancreatitis",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/pancreatitis_508.pdf",
+      "filename": "niddk-pancreatitis.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-barretts",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/Barretts_Esophagus_508.pdf",
+      "filename": "niddk-barretts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-diverticular",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/diverticulosis_508.pdf",
+      "filename": "niddk-diverticular.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-gas",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/gas_508.pdf",
+      "filename": "niddk-gas.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-indigestion",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/dyspepsia_508.pdf",
+      "filename": "niddk-indigestion.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-hemorrhoids",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/hemorrhoids_508.pdf",
+      "filename": "niddk-hemorrhoids.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-kidneys-work",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/yourkidneys_508.pdf",
+      "filename": "niddk-kidneys-work.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-ckd",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/about-chronic-kidney-disease_508.pdf",
+      "filename": "niddk-ckd.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-kidney-failure",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/Kidney_Failure_What_to_Expect_508.pdf",
+      "filename": "niddk-kidney-failure.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-dialysis",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/hemodialysis_508.pdf",
+      "filename": "niddk-dialysis.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-peritoneal",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/peritoneal_508.pdf",
+      "filename": "niddk-peritoneal.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-kidney-stones",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/Kidney_Stones_508.pdf",
+      "filename": "niddk-kidney-stones.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-glomerular",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/glomerular_diseases_508.pdf",
+      "filename": "niddk-glomerular.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-pkd",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/polycystic_kidney_disease_508.pdf",
+      "filename": "niddk-pkd.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-uti",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/uti_adults_508.pdf",
+      "filename": "niddk-uti.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-bladder-women",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/bcw_508.pdf",
+      "filename": "niddk-bladder-women.pdf",
+      "status": "downloaded",
+      "bytes": 888714,
+      "error": null
+    },
+    {
+      "id": "niddk-prostate",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/prostate_problems_508.pdf",
+      "filename": "niddk-prostate.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-bph",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/prostate_enlargement_bph_508.pdf",
+      "filename": "niddk-bph.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-erectile",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/erectile_dysfunction_508.pdf",
+      "filename": "niddk-erectile.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-interstitial-cystitis",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/interstitial_cystitis_508.pdf",
+      "filename": "niddk-interstitial-cystitis.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-weight-health",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Weight-Management/health_risks_overweight_508.pdf",
+      "filename": "niddk-weight-health.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-weight-loss",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Weight-Management/choosing_safe_program_508.pdf",
+      "filename": "niddk-weight-loss.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-bariatric",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Weight-Management/bariatric_surgery_508.pdf",
+      "filename": "niddk-bariatric.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-gout",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/gout_508.pdf",
+      "filename": "niddk-gout.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-anemia-ckd",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/anemia_ckd_508.pdf",
+      "filename": "niddk-anemia-ckd.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-nutrition-ckd",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/nutrition_advanced_ckd_508.pdf",
+      "filename": "niddk-nutrition-ckd.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-eating-ckd",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/eating_right_508.pdf",
+      "filename": "niddk-eating-ckd.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "niddk-fatty-liver",
+      "url": "https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/nafld_nash_508.pdf",
+      "filename": "niddk-fatty-liver.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-vis-flu",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/flu.pdf",
+      "filename": "cdc-vis-flu.pdf",
+      "status": "downloaded",
+      "bytes": 185337,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-covid",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/covid-19.pdf",
+      "filename": "cdc-vis-covid.pdf",
+      "status": "downloaded",
+      "bytes": 206094,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-mmr",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mmr.pdf",
+      "filename": "cdc-vis-mmr.pdf",
+      "status": "downloaded",
+      "bytes": 187709,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-tdap",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/tdap.pdf",
+      "filename": "cdc-vis-tdap.pdf",
+      "status": "downloaded",
+      "bytes": 185977,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-td",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/td.pdf",
+      "filename": "cdc-vis-td.pdf",
+      "status": "downloaded",
+      "bytes": 164746,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-varicella",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/varicella.pdf",
+      "filename": "cdc-vis-varicella.pdf",
+      "status": "downloaded",
+      "bytes": 184737,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-shingles",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/shingles-recombinant.pdf",
+      "filename": "cdc-vis-shingles.pdf",
+      "status": "downloaded",
+      "bytes": 174499,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-hep-a",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hep-a.pdf",
+      "filename": "cdc-vis-hep-a.pdf",
+      "status": "downloaded",
+      "bytes": 182442,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-hep-b",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hep-b.pdf",
+      "filename": "cdc-vis-hep-b.pdf",
+      "status": "downloaded",
+      "bytes": 173811,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-hib",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hib.pdf",
+      "filename": "cdc-vis-hib.pdf",
+      "status": "downloaded",
+      "bytes": 176094,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-hpv",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hpv.pdf",
+      "filename": "cdc-vis-hpv.pdf",
+      "status": "downloaded",
+      "bytes": 164788,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-ipv",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/ipv.pdf",
+      "filename": "cdc-vis-ipv.pdf",
+      "status": "downloaded",
+      "bytes": 204541,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-mening",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mening.pdf",
+      "filename": "cdc-vis-mening.pdf",
+      "status": "downloaded",
+      "bytes": 188418,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-meningb",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mening-serogroupb.pdf",
+      "filename": "cdc-vis-meningb.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-vis-pcv",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/pcv.pdf",
+      "filename": "cdc-vis-pcv.pdf",
+      "status": "downloaded",
+      "bytes": 183621,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-ppsv",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/ppv.pdf",
+      "filename": "cdc-vis-ppsv.pdf",
+      "status": "downloaded",
+      "bytes": 202975,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-rotavirus",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rotavirus.pdf",
+      "filename": "cdc-vis-rotavirus.pdf",
+      "status": "downloaded",
+      "bytes": 164673,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-rsv",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rsv.pdf",
+      "filename": "cdc-vis-rsv.pdf",
+      "status": "downloaded",
+      "bytes": 197301,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-dtap",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/dtap.pdf",
+      "filename": "cdc-vis-dtap.pdf",
+      "status": "downloaded",
+      "bytes": 170202,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-multi",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/multi.pdf",
+      "filename": "cdc-vis-multi.pdf",
+      "status": "downloaded",
+      "bytes": 222418,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-adenovirus",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/adenovirus.pdf",
+      "filename": "cdc-vis-adenovirus.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-vis-anthrax",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/anthrax.pdf",
+      "filename": "cdc-vis-anthrax.pdf",
+      "status": "downloaded",
+      "bytes": 131453,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-cholera",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/cholera.pdf",
+      "filename": "cdc-vis-cholera.pdf",
+      "status": "downloaded",
+      "bytes": 232496,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-japanese-encephalitis",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/je-ixiaro.pdf",
+      "filename": "cdc-vis-japanese-encephalitis.pdf",
+      "status": "downloaded",
+      "bytes": 220402,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-rabies",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rabies.pdf",
+      "filename": "cdc-vis-rabies.pdf",
+      "status": "downloaded",
+      "bytes": 131386,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-typhoid",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/typhoid.pdf",
+      "filename": "cdc-vis-typhoid.pdf",
+      "status": "downloaded",
+      "bytes": 153533,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-yellow-fever",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/yf.pdf",
+      "filename": "cdc-vis-yellow-fever.pdf",
+      "status": "downloaded",
+      "bytes": 158400,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-smallpox",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/smallpox-monkeypox.pdf",
+      "filename": "cdc-vis-smallpox.pdf",
+      "status": "downloaded",
+      "bytes": 249402,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-denvaxia",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/dengue.pdf",
+      "filename": "cdc-vis-denvaxia.pdf",
+      "status": "downloaded",
+      "bytes": 198088,
+      "error": null
+    },
+    {
+      "id": "cdc-vis-mmrv",
+      "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mmrv.pdf",
+      "filename": "cdc-vis-mmrv.pdf",
+      "status": "downloaded",
+      "bytes": 190725,
+      "error": null
+    },
+    {
+      "id": "cdc-treating-flu",
+      "url": "https://www.cdc.gov/flu/media/pdfs/2024/09/treating-influenza.pdf",
+      "filename": "cdc-treating-flu.pdf",
+      "status": "downloaded",
+      "bytes": 373247,
+      "error": null
+    },
+    {
+      "id": "cdc-flu-recommendations-2025",
+      "url": "https://www.cdc.gov/flu/media/pdfs/2025-2026-summary-of-recommendations.pdf",
+      "filename": "cdc-flu-recommendations-2025.pdf",
+      "status": "downloaded",
+      "bytes": 378560,
+      "error": null
+    },
+    {
+      "id": "cdc-protect-circle-life",
+      "url": "https://www.cdc.gov/flu-resources/media/pdfs/2024/07/protect_circle_life_factsheet.pdf",
+      "filename": "cdc-protect-circle-life.pdf",
+      "status": "downloaded",
+      "bytes": 746660,
+      "error": null
+    },
+    {
+      "id": "cdc-handwashing",
+      "url": "https://www.cdc.gov/handwashing/pdf/hand-washing-poster.pdf",
+      "filename": "cdc-handwashing.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-bp-facts",
+      "url": "https://www.cdc.gov/bloodpressure/docs/ConsumerEd_HBP.pdf",
+      "filename": "cdc-bp-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-diabetes-report-card",
+      "url": "https://www.cdc.gov/diabetes/pdfs/library/Diabetes-Report-Card-2014.pdf",
+      "filename": "cdc-diabetes-report-card.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-asthma-facts",
+      "url": "https://www.cdc.gov/asthma/pdfs/asthma_facts_program_grantees.pdf",
+      "filename": "cdc-asthma-facts.pdf",
+      "status": "downloaded",
+      "bytes": 2776503,
+      "error": null
+    },
+    {
+      "id": "cdc-copd-facts",
+      "url": "https://www.cdc.gov/copd/pdfs/copd_factsheet.pdf",
+      "filename": "cdc-copd-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-stroke-facts",
+      "url": "https://www.cdc.gov/stroke/docs/consumered_stroke.pdf",
+      "filename": "cdc-stroke-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-heart-disease-facts",
+      "url": "https://www.cdc.gov/heartdisease/docs/consumered_heartdisease.pdf",
+      "filename": "cdc-heart-disease-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-sodium-facts",
+      "url": "https://www.cdc.gov/salt/pdfs/sodium_role_processed.pdf",
+      "filename": "cdc-sodium-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-obesity-facts",
+      "url": "https://www.cdc.gov/obesity/downloads/obesity_toolkit_factsheet.pdf",
+      "filename": "cdc-obesity-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-physical-activity",
+      "url": "https://www.cdc.gov/physicalactivity/downloads/healthy-people-physical-activity.pdf",
+      "filename": "cdc-physical-activity.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-smoking-facts",
+      "url": "https://www.cdc.gov/tobacco/data_statistics/fact_sheets/health_effects/effects_cig_smoking/pdfs/cigarette-smoking-fact-sheet.pdf",
+      "filename": "cdc-smoking-facts.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-colorectal",
+      "url": "https://www.cdc.gov/cancer/colorectal/pdf/colorectal-cancer-screening-fact-sheet-508.pdf",
+      "filename": "cdc-colorectal.pdf",
+      "status": "downloaded",
+      "bytes": 551817,
+      "error": null
+    },
+    {
+      "id": "cdc-breast-cancer",
+      "url": "https://www.cdc.gov/cancer/breast/pdf/breast-cancer-screening-fact-sheet-508.pdf",
+      "filename": "cdc-breast-cancer.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-cervical-cancer",
+      "url": "https://www.cdc.gov/cancer/cervical/pdf/cervical-cancer-screening-fact-sheet-508.pdf",
+      "filename": "cdc-cervical-cancer.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-skin-cancer",
+      "url": "https://www.cdc.gov/cancer/skin/pdf/skincancerfactsheet.pdf",
+      "filename": "cdc-skin-cancer.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "cdc-oral-health",
+      "url": "https://www.cdc.gov/oralhealth/publications/factsheets/dental_caries.htm.pdf",
+      "filename": "cdc-oral-health.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "nhlbi-dash",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf",
+      "filename": "nhlbi-dash.pdf",
+      "status": "downloaded",
+      "bytes": 811872,
+      "error": null
+    },
+    {
+      "id": "nhlbi-healthy-heart",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/healthy_heart.pdf",
+      "filename": "nhlbi-healthy-heart.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "nhlbi-lower-cholesterol",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/chol_tlc.pdf",
+      "filename": "nhlbi-lower-cholesterol.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "nhlbi-live-healthier",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/living_well.pdf",
+      "filename": "nhlbi-live-healthier.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "nhlbi-physical-activity",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/phy_active.pdf",
+      "filename": "nhlbi-physical-activity.pdf",
+      "status": "downloaded",
+      "bytes": 1355473,
+      "error": null
+    },
+    {
+      "id": "nhlbi-asthma-action",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/lung/asthma_actplan.pdf",
+      "filename": "nhlbi-asthma-action.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "nhlbi-asthma-guide",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/lung/SoYouHaveAsthma_Poster-FINAL-508.pdf",
+      "filename": "nhlbi-asthma-guide.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "nhlbi-copd",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/lung/copd-atrisk.pdf",
+      "filename": "nhlbi-copd.pdf",
+      "status": "downloaded",
+      "bytes": 262728,
+      "error": null
+    },
+    {
+      "id": "nhlbi-sleep",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf",
+      "filename": "nhlbi-sleep.pdf",
+      "status": "downloaded",
+      "bytes": 2362874,
+      "error": null
+    },
+    {
+      "id": "nhlbi-overweight",
+      "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/aim_hwt.pdf",
+      "filename": "nhlbi-overweight.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "ods-vitamin-d",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/VitaminD-Consumer.pdf",
+      "filename": "ods-vitamin-d.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-vitamin-c",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/VitaminC-Consumer.pdf",
+      "filename": "ods-vitamin-c.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-vitamin-b12",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/VitaminB12-Consumer.pdf",
+      "filename": "ods-vitamin-b12.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-calcium",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Calcium-Consumer.pdf",
+      "filename": "ods-calcium.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-iron",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Iron-Consumer.pdf",
+      "filename": "ods-iron.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-folate",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Folate-Consumer.pdf",
+      "filename": "ods-folate.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-magnesium",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Magnesium-Consumer.pdf",
+      "filename": "ods-magnesium.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-omega3",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Omega3FattyAcids-Consumer.pdf",
+      "filename": "ods-omega3.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-zinc",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Zinc-Consumer.pdf",
+      "filename": "ods-zinc.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-probiotics",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Probiotics-Consumer.pdf",
+      "filename": "ods-probiotics.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-multivitamin",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/MVMS-Consumer.pdf",
+      "filename": "ods-multivitamin.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-vitamin-a",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/VitaminA-Consumer.pdf",
+      "filename": "ods-vitamin-a.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-vitamin-e",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/VitaminE-Consumer.pdf",
+      "filename": "ods-vitamin-e.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-vitamin-k",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/VitaminK-Consumer.pdf",
+      "filename": "ods-vitamin-k.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-potassium",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Potassium-Consumer.pdf",
+      "filename": "ods-potassium.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-selenium",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Selenium-Consumer.pdf",
+      "filename": "ods-selenium.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-iodine",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/Iodine-Consumer.pdf",
+      "filename": "ods-iodine.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "ods-fiber",
+      "url": "https://ods.od.nih.gov/pdf/factsheets/WeightLoss-Consumer.pdf",
+      "filename": "ods-fiber.pdf",
+      "status": "http_error",
+      "bytes": 0,
+      "error": "HTTP 403"
+    }
+  ]
+}

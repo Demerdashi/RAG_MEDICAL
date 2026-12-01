@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.python-version
+
+# Data & index (large / regenerable)
+data/pdfs/
+data/index/
+data/text/
+*.bin
+*.sqlite3
+
+# Eval artifacts that contain machine-specific paths
+eval/results.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Models cache (local)
+.cache/
+models/

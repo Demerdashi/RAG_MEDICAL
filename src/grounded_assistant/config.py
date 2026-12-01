@@ -2,9 +2,10 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-# Project root: .../Project1
+# Project root (repo checkout)
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data"
 PDF_DIR = DATA_DIR / "pdfs"
@@ -21,13 +22,16 @@ COLLECTION_NAME = "medical_corpus"
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file=ROOT / ".env",
         env_file_encoding="utf-8",
         extra="ignore",
     )
 
-    ollama_host: str = "http://127.0.0.1:11434"
-    ollama_model: str = "llama3.1:8b"
+    # Read from .env too; the SDK also falls back to the process env / `ant auth login`.
+    anthropic_api_key: SecretStr | None = None
+    anthropic_model: str = "claude-opus-5-5"
+    # low | medium | high | xhigh | max (Opus 5.5 defaults to medium; set explicitly)
+    anthropic_effort: str = "medium"
     retrieval_threshold: float = 0.42
     embedding_model: str = "BAAI/bge-small-en-v1.5"
     top_k: int = 6

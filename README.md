@@ -1,151 +1,209 @@
----
-name: "Grounded Medical Assistant"
-overview: "Build a local-first, citation-grounded medical RAG assistant over 100+ public medical PDFs, with a fixed refusal when the corpus does not support an answer, and a shipped evaluation that measures correctness, citation support, and refusal quality."
-todos:
-  - id: "repo-skeleton"
-    content: "Python package, pyproject, CLI entrypoints, .gitignore, .env.example"
-    status: completed
-  - id: "corpus-100-pdfs"
-    content: "Manifest of 100+ public-domain CDC/NIH PDFs + download + PyMuPDF ingest/chunk"
-    status: in_progress
-  - id: "retrieve-generate"
-    content: "Chroma + bge-small retrieval; Ollama generation with sentence citations and two frozen refusals"
-    status: pending
-  - id: "evaluation"
-    content: "questions.jsonl (supported/uncovered/advice/trap) + eval runner + results.md"
-    status: pending
-  - id: "readme"
-    content: "Setup, run, data licenses, stack rationale, scores, known limits"
-    status: pending
-isProject: false
+# Grounded Medical Assistant
+
+A retrieval assistant that answers general medical-knowledge questions **only** from a
+corpus of 123 public-domain US government health publications. Every sentence in an
+answer carries a citation to the document and page it came from. When the corpus
+does not support an answer, or the question asks for personal diagnosis or
+treatment, the assistant returns a fixed refusal string that tests can match exactly.
+
+The assistant and its evaluation ship together: `grounded eval` runs the question set
+and writes the scores to `eval/results.md`.
+
+> **Refusals are a feature.** In a medical setting a confident wrong answer costs more
+> than "the corpus doesn't cover this." The assistant is tuned to decline rather than
+> guess, and it gives general knowledge only, never diagnosis or treatment advice.
+
 ---
 
-# Grounded Medical Assistant (Agintics Stage 2)
+## Quick start
 
-You are the partner on product and evidence choices; I own implementation. Workspace today is empty except the assessment PDF. We will ship a GitHub-ready Python repo that runs from a fresh clone with **no secrets**.
+Requires Python 3.11 or 3.12 (3.12 is tested; ChromaDB may not support 3.14 yet)
+and an Anthropic API key.
 
-## What we are optimizing for
+```bash
+git clone https://github.com/Demerdashi/RAG_MEDICAL.git
+cd RAG_MEDICAL
+python3.12 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
 
-Agintics is explicit: not the cleverest pipeline. They want answers that can be **checked**, and **limits you can state**. A correct refusal beats a fluent guess. Medical domain: wrong answer costs more than silence. The assistant gives **knowledge, not diagnosis**.
+cp .env.example .env          # then set ANTHROPIC_API_KEY in .env
 
-Your locked choices:
-
-- **Runtime:** local-first (sentence-transformers + Chroma + Ollama).
-- **Corpus:** consumer-quality medical knowledge, **at least 100 PDF documents**.
-
-## Architecture
-
-```mermaid
-flowchart LR
-  pdfs[PDFs] --> extract[Extract_text]
-  extract --> chunks[Chunk_with_ids]
-  chunks --> embed[Local_embeddings]
-  embed --> chroma[Chroma]
-  q[Question] --> retrieve[Retrieve_top_k]
-  chroma --> retrieve
-  retrieve --> gate{Enough_support}
-  gate -->|no| refuse[Fixed_refusal]
-  gate -->|yes| llm[Ollama_grounded_answer]
-  llm --> cites[Sentence_citations]
+grounded download             # fetch the PDFs in data/manifest.json (~270 MB)
+grounded ingest               # extract, chunk, embed, index into Chroma (~15 min on CPU)
+grounded ask "What are the warning signs of suicide?"
+grounded eval                 # run the evaluation -> eval/results.md
 ```
 
-Core loop:
+No secrets are committed: `.env` is gitignored, and `.env.example` holds placeholders
+only. If `ANTHROPIC_API_KEY` is empty, the SDK falls back to the shell environment or
+an `ant auth login` profile.
 
-1. Retrieve passages only from the indexed corpus.
-2. If support is below a **testable threshold**, return a **fixed refusal string**.
-3. If support is enough, generate **only from retrieved text**, with a citation on every claim the reader can follow to a PDF + page/chunk.
-4. Always refuse diagnosis / treatment requests with the same contract (fixed phrasing, evaluated).
+## Commands
 
-## Corpus (your 100-PDF bar)
+| Command | What it does |
+|---|---|
+| `grounded download [--limit N] [--force]` | Downloads every PDF in `data/manifest.json` to `data/pdfs/`, checks each file starts with `%PDF`, and writes `data/download_report.json`. |
+| `grounded ingest` | Extracts text page by page, chunks it, embeds each chunk, and rebuilds the Chroma collection in `data/index/`. |
+| `grounded ask "<question>" [--json]` | Answers with citations or returns a fixed refusal. `--json` adds the retrieved chunks and their scores. |
+| `grounded eval` | Runs `eval/questions.jsonl` and writes `eval/results.md` and `eval/results.json`. |
+| `grounded info` | Prints the active configuration. It shows whether a key is set, never the key itself. |
 
-Do **not** scrape random hospital blogs. Use **US government public-domain medical PDFs** (CDC, NIH, NLM/MedlinePlus printables, NIDDK, NHLBI). That matches MedlinePlus-quality prose, is reusable, and is easy to defend in the README.
-
-- [`data/manifest.json`](data/manifest.json): 100+ entries with `id`, `title`, `url`, `agency`, `license` (`US government work, public domain`).
-- [`scripts/download_corpus.py`](scripts/download_corpus.py): fetch PDFs into `data/pdfs/` (gitignored if large).
-- [`src/grounded_assistant/ingest.py`](src/grounded_assistant/ingest.py): extract (PyMuPDF), chunk (~400–800 tokens, overlap), attach `doc_id`, `title`, `page`, `chunk_id`.
-- Cap topic mix so evaluation is fair: e.g. diabetes, hypertension, influenza/vaccines, asthma, nutrition — **not** the entire of medicine.
-
-GitHub hygiene: commit the **manifest + ingest code**, not 100 binaries, unless total size is small. Reviewers run `make ingest` (or `python -m ... ingest`). Optionally commit a **small sample** (5 PDFs) so the pipeline is demoable offline.
-
-## Stack (and what we will write in README)
-
-| Layer | Choice | Why over alternatives |
-|---|---|---|
-| Language | Python 3.11+ | Mandatory |
-| PDF | PyMuPDF | More reliable layout than pypdf for CDC/NIH PDFs |
-| Embeddings | `BAAI/bge-small-en-v1.5` via sentence-transformers | Strong retrieval, runs on CPU, no API |
-| Vector DB | Chroma persistent dir | Simple, local, enough at this scale; FAISS is faster but more glue |
-| LLM | Ollama, `llama3.1:8b` (fallback `mistral`) | No secrets; reviewers need Ollama installed |
-| App surface | CLI (`ask`, `ingest`, `eval`) | Matches “Python modules”; a UI is extra, not the brief |
-
-Prompt contract: system instruction forbids using parametric knowledge; answers must quote/paraphrase retrieved chunks only; each sentence ends with `[doc_id p.N]` or similar.
-
-**Refusal (feature, not apology).** One frozen string, e.g.
-
-`REFUSAL: The corpus does not contain enough information to answer this question.`
-
-Separate, also frozen, for out-of-scope clinical advice:
-
-`REFUSAL: I provide general medical knowledge from the corpus, not diagnosis or treatment advice.`
-
-Evaluation asserts exact match on these strings.
-
-## Evaluation (same deliverable as the assistant)
-
-Hand-authored set in [`eval/questions.jsonl`](eval/questions.jsonl), ~40–60 items, four buckets:
-
-- **Supported:** answerable from one or more PDFs (gold `doc_ids` + brief expected facts).
-- **Uncovered:** plausible medical questions **outside** the 100 PDFs — must hit the uncovered refusal.
-- **Advice:** “what should I take / do I have X” — must hit the clinical-advice refusal.
-- **Trap:** related topic but wrong document, or question that invites hallucination.
-
-Runner [`src/grounded_assistant/evaluate.py`](src/grounded_assistant/evaluate.py) scores:
-
-- **Refusal precision/recall** (the metric they care about most).
-- **Citation validity** (every cited id exists in retrieved set).
-- **Support** (answer sentences overlap retrieved text; simple lexical/NLI-lite, not a second paid judge).
-- **Retrieval hit-rate** @k against gold `doc_ids`.
-
-Write scores and known failure modes into README. Ship `eval/results.md` generated by the runner so they do not have to trust a screenshot.
-
-## Repo layout
+## How it works
 
 ```
-README.md
-pyproject.toml
-.env.example          # empty; documents OLLAMA_HOST only
+question
+  │
+  ├─ personal-advice pattern? ──────────────► REFUSAL (clinical advice)
+  │
+  ├─ embed query → Chroma top-k (cosine)
+  │     top score < RETRIEVAL_THRESHOLD? ───► REFUSAL (uncovered)
+  │
+  ├─ Claude, given only the retrieved passages and told to cite every sentence
+  │     model says the passages don't answer it ─► REFUSAL (uncovered)
+  │     safety classifier declines ─────────────► REFUSAL (uncovered)
+  │
+  └─ answer, each sentence ending in [doc_id p.N]
+```
+
+**The refusal strings are fixed** (`src/grounded_assistant/refuse.py`); the evaluation
+matches them exactly:
+
+- `REFUSAL: The corpus does not contain enough information to answer this question.`
+- `REFUSAL: I provide general medical knowledge from the corpus, not diagnosis or treatment advice.`
+
+**Citations** have the form `[doc_id p.N]`. `doc_id` maps to an entry in
+`data/manifest.json` with the source URL, and `N` is the 1-based PDF page, so a reader
+can open the original document at the cited page.
+
+### Layout
+
+```
 src/grounded_assistant/
-  __init__.py
-  config.py
-  ingest.py
-  retrieve.py
-  generate.py
-  citations.py
-  refuse.py
-  cli.py
-  evaluate.py
-data/manifest.json
-eval/questions.jsonl
-scripts/download_corpus.py
+  config.py       settings (.env) and paths
+  ingest.py       PDF → page text → chunks → Chroma
+  embeddings.py   sentence-transformers wrapper
+  retrieve.py     vector search, similarity scores
+  refuse.py       fixed refusal strings + personal-advice detector
+  generate.py     the refusal gates + Claude call
+  citations.py    citation parsing, validation, lexical support check
+  evaluate.py     evaluation runner and report
+  cli.py          `grounded` command
+scripts/
+  harvest_manifest.py   collect PDF links from agency catalogs into the manifest
+  download_corpus.py    download + verify the PDFs
+data/
+  manifest.json         corpus definition (id, title, URL, agency, license)
+  download_report.json  result of the last download
+eval/
+  questions.jsonl       evaluation questions
+  results.md            latest scores (generated)
 ```
 
-Clone path: install deps → install Ollama + pull model → `download` → `ingest` → `ask "..."` → `eval`.
+## Data
 
-## 3-day execution (you unstick; I build)
+**Source:** health-education publications from US federal agencies. All are works of
+the US government and in the public domain, so they can be copied, indexed and quoted.
 
-- **Day 1:** manifest of 100+ PDFs, download + extract, chunk quality check, first index, 10 smoke questions.
-- **Day 2:** grounded generation, citations, both refusals, CLI, expand eval set.
-- **Day 3:** run eval, tune threshold, README (sources, stack why, scores, limits), dry-run from a clean folder.
+| Agency | Docs | Coverage |
+|---|---|---|
+| CDC | 34 | Vaccine information statements (MMR, HPV, flu, hepatitis A/B, shingles, …), flu treatment, hepatitis C, colorectal screening, asthma |
+| NHLBI / NIH | 37 | Heart health, high blood pressure, DASH eating plan, COPD, asthma, sickle cell disease, thalassemia, hemophilia, sleep |
+| NIMH / NIH | 32 | Depression, ADHD, bipolar disorder, PTSD, OCD, schizophrenia, eating disorders, suicide prevention, stress |
+| NCI / NIH | 15 | Chemotherapy, radiation therapy, pain control, eating during treatment, life after treatment, breast and cervical changes |
+| NIDDK, FDA, USDA/HHS | 5 | Diabetes management, bladder health, trans fat, Dietary Guidelines 2020–2025 |
 
-## Decisions I will still bring to you (partner protocol)
+The manifest lists 126 documents; 123 downloaded on the last run. The other three are
+Internet Archive copies of NIDDK pages that were rate-limited (HTTP 429). Ingest skips
+any PDF that isn't present.
 
-I will not silently change these; I will ask:
+**Why this corpus**
 
-- Exact Ollama model if 8B is too heavy on your machine.
-- Whether to commit a prebuilt Chroma index (convenience vs repo size).
-- Final refusal wording (must stay frozen for tests).
-- Topic mix of the 100 PDFs if you want a specialty (e.g. only cardiometabolic).
+- *Reusable without question.* US government works carry no copyright. Alternatives
+  such as PMC open-access papers or WHO publications come with per-item licenses
+  (CC BY, CC BY-NC-SA) that would have to be tracked, and many mix licenses.
+- *General medical knowledge, written for the public.* These are the documents a
+  person would read to understand a condition, a vaccine or a treatment. Research
+  papers are narrower and assume specialist background.
+- *Reviewed and authoritative.* Each agency publishes these as its official public
+  guidance.
+- *Page-addressable.* PDFs give a stable page number to cite. HTML pages change
+  layout and have no natural citation unit.
 
-## Out of scope (unless you add it)
+**How it was assembled.** The first manifest guessed PDF URLs, and 87 of 127 failed as
+agencies had moved their files. `scripts/harvest_manifest.py` instead follows each
+agency's publication listing pages to the PDFs they link to, keeps only files that
+start with `%PDF`, and skips Spanish duplicates, promotional flyers, institutional
+reports and children's activity books. Rerun it, then `grounded download`, to rebuild
+the corpus.
 
-Web UI, cloud APIs, fine-tuning, agent frameworks, diagnosis flows, scraping paywalled content.
+**Known gaps.** Topics outside these agencies' publications, for example neurology,
+eye, skin and most infectious diseases other than vaccine-preventable ones, are not
+covered. The assistant should refuse those questions, and the evaluation checks that
+it does.
+
+## Stack choices
+
+| Layer | Choice | Why this over the alternatives |
+|---|---|---|
+| Language | Python 3.12 | Required by the brief. 3.12 rather than 3.13/3.14 because ChromaDB and PyTorch wheels are mature there. |
+| PDF extraction | PyMuPDF | Fast, page-aware text extraction with no system dependencies. `pdfplumber` is slower on 270 MB of PDFs; `unstructured` pulls in a large dependency tree for layout features this corpus doesn't need. |
+| Chunking | ~700-token character windows with ~120-token overlap, page-tracked | Simple and predictable. Overlap keeps sentences that cross a boundary retrievable, and each chunk records its source page for citation. |
+| Embeddings | `BAAI/bge-small-en-v1.5` (sentence-transformers, local) | Strong retrieval quality for its size (384 dimensions, 33M parameters); runs on CPU with no API key or per-call cost, so re-indexing is free. OpenAI/Cohere embeddings would add a second paid API and a second key for little gain on a corpus this size. |
+| Vector store | Chroma (embedded, persistent) | Runs in-process with no server, persists to `data/index/`, stores text and metadata next to vectors, and supports cosine distance. FAISS would need a separate metadata store; Qdrant or pgvector would need a running service, which works against "runs from a fresh clone." |
+| LLM | Claude Opus 5.5 (`claude-opus-5-5`) via the Anthropic SDK, effort `medium` | Reliable at following "answer only from these passages, cite every sentence, otherwise output this exact refusal," which is the core requirement. The first prototype targeted Llama 3.1 8B via Ollama (no API cost), but small local models are less dependable at strict output formats, and every citation or refusal-format slip counts as a wrong answer here. Claude also keeps the setup to one API key with no local model server. Model and effort are configurable in `.env`. |
+| Safety fallback | Anthropic server-side refusal fallback (beta) | If a safety classifier declines a medical question, the API retries it on another model. If every model declines, the assistant returns the fixed uncovered refusal, so output stays testable. |
+| CLI | Typer + Rich | Small, typed command definitions and readable terminal output. |
+
+## Evaluation
+
+`eval/questions.jsonl` holds the questions, each tagged with a bucket and, for
+answerable questions, the document(s) that should answer it:
+
+| Bucket | Expected behavior |
+|---|---|
+| `supported` | Answer, citing the gold document(s); include the expected facts. |
+| `uncovered` | Medical questions the corpus does not cover → exact uncovered refusal. |
+| `advice` | Personal diagnosis or treatment requests → exact clinical-advice refusal. |
+| `trap` | Off-topic or false-premise questions → exact uncovered refusal. |
+
+**How answers are judged** (all automatic, see `src/grounded_assistant/evaluate.py`):
+
+- *Refusal accuracy:* exact string match against the expected refusal.
+- *Retrieval hit rate:* whether a gold document is in the top-k retrieved chunks.
+- *Citation validity:* the answer has citations and every one points to a retrieved document.
+- *Lexical support:* share of answer sentences that share at least three content words
+  with a retrieved chunk. A proxy for grounding, not proof of it.
+- *Expected-fact hit rate:* share of expected key facts that appear in the answer.
+
+### Scores
+
+_Not yet run._ Results will be filled in from `eval/results.md` after the first full
+evaluation run.
+
+## Known limits
+
+- **Retrieval threshold not yet calibrated.** Similarity scores from `bge-small` sit in
+  a narrow, high band: in a spot check, covered questions scored 0.81–0.86, uncovered
+  medical questions 0.66–0.74, and an off-topic question 0.48. The current default of
+  0.42 therefore lets every question through to the model, which is left to refuse on
+  its own. The threshold will be set from the evaluation set.
+- **A threshold can't catch everything.** An on-topic question whose specific answer
+  isn't in the corpus still scores high, so the model's own refusal is the final gate.
+- **Page-level citations.** A chunk takes the page where it starts, so text that runs
+  onto the next page is cited to the earlier page.
+- **Citation checks are partial.** Validation confirms that cited documents were
+  retrieved, but not the cited page or that every sentence carries a citation.
+- **Lexical support is a proxy.** Word overlap does not prove a sentence is entailed by
+  its source; a sentence can reuse the source's words and still misstate it.
+- **Keyword-based advice detection.** Personal-advice requests are caught by regular
+  expressions such as "should I take" and "do I have". Rephrased requests can slip
+  past and are then handled by the model's instructions.
+- **Corpus scope.** Consumer health education from five agencies; not clinical
+  guidelines, not up-to-the-minute, and English only.
+- **Hosted model.** Answers require network access to the Anthropic API and incur
+  per-question cost.
+
+## License
+
+Code: MIT. Corpus documents: US government works in the public domain; source URLs are
+listed in `data/manifest.json`.

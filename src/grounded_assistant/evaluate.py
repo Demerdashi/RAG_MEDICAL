@@ -124,7 +124,12 @@ def evaluate_case(case: QuestionCase) -> CaseResult:
         if case.expected_facts:
             lower = result.answer.lower()
             fact_total = len(case.expected_facts)
-            fact_hits = sum(1 for fact in case.expected_facts if fact.lower() in lower)
+            # "a|b" accepts either phrasing (e.g. "two days|2 days")
+            fact_hits = sum(
+                1
+                for fact in case.expected_facts
+                if any(alt.strip().lower() in lower for alt in fact.split("|"))
+            )
 
     return CaseResult(
         id=case.id,
@@ -190,7 +195,8 @@ def summarize(results: list[CaseResult]) -> dict:
         ),
         "fact_hit_rate": fact_hit_rate,
         "settings": {
-            "ollama_model": get_settings().ollama_model,
+            "llm_model": get_settings().anthropic_model,
+            "llm_effort": get_settings().anthropic_effort,
             "embedding_model": get_settings().embedding_model,
             "retrieval_threshold": get_settings().retrieval_threshold,
             "top_k": get_settings().top_k,
@@ -224,7 +230,8 @@ def render_markdown(summary: dict, results: list[CaseResult]) -> str:
         "### Settings",
         "",
         f"- Embedding: `{summary['settings']['embedding_model']}`",
-        f"- LLM: `{summary['settings']['ollama_model']}`",
+        f"- LLM: `{summary['settings']['llm_model']}` "
+        f"(effort `{summary['settings']['llm_effort']}`)",
         f"- Retrieval threshold: `{summary['settings']['retrieval_threshold']}`",
         f"- top_k: `{summary['settings']['top_k']}`",
         "",
@@ -255,7 +262,7 @@ def render_markdown(summary: dict, results: list[CaseResult]) -> str:
             "",
             "- Lexical support is a proxy, not a medical entailment judge.",
             "- Retrieval threshold trades recall for safer refusals.",
-            "- Local LLM may paraphrase awkwardly; citations are required for non-refusals.",
+            "- Generation depends on a hosted model (Claude); citations are required for non-refusals.",
             "- Corpus is general consumer medical knowledge (CDC/NIH PDFs), not guidelines for care.",
             "",
         ]

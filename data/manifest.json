@@ -1,519 +1,1239 @@
 [
-  {
-    "id": "cdc-asthma-facts",
-    "title": "Asthma Facts",
-    "url": "https://www.cdc.gov/asthma/pdfs/asthma_facts_program_grantees.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "asthma"
-    ],
-    "filename": "cdc-asthma-facts.pdf"
-  },
-  {
-    "id": "cdc-colorectal",
-    "title": "Colorectal Cancer Screening Fact Sheet",
-    "url": "https://www.cdc.gov/cancer/colorectal/pdf/colorectal-cancer-screening-fact-sheet-508.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "cancer"
-    ],
-    "filename": "cdc-colorectal.pdf"
-  },
-  {
-    "id": "cdc-flu-recommendations-2025",
-    "title": "ACIP Influenza Vaccine Recommendations Summary 2025-26",
-    "url": "https://www.cdc.gov/flu/media/pdfs/2025-2026-summary-of-recommendations.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "influenza",
-      "vaccines"
-    ],
-    "filename": "cdc-flu-recommendations-2025.pdf"
-  },
-  {
-    "id": "cdc-protect-circle-life",
-    "title": "Protect the Circle of Life Flu Fact Sheet",
-    "url": "https://www.cdc.gov/flu-resources/media/pdfs/2024/07/protect_circle_life_factsheet.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "influenza"
-    ],
-    "filename": "cdc-protect-circle-life.pdf"
-  },
-  {
-    "id": "cdc-treating-flu",
-    "title": "Treating Influenza (Flu)",
-    "url": "https://www.cdc.gov/flu/media/pdfs/2024/09/treating-influenza.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "influenza",
-      "asthma",
-      "diabetes"
-    ],
-    "filename": "cdc-treating-flu.pdf"
-  },
-  {
-    "id": "cdc-vis-anthrax",
-    "title": "Anthrax Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/anthrax.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-anthrax.pdf"
-  },
-  {
-    "id": "cdc-vis-cholera",
-    "title": "Cholera Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/cholera.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-cholera.pdf"
-  },
-  {
-    "id": "cdc-vis-covid",
-    "title": "COVID-19 Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/covid-19.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines",
-      "covid"
-    ],
-    "filename": "cdc-vis-covid.pdf"
-  },
-  {
-    "id": "cdc-vis-denvaxia",
-    "title": "Dengue Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/dengue.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-denvaxia.pdf"
-  },
-  {
-    "id": "cdc-vis-dtap",
-    "title": "DTaP Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/dtap.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-dtap.pdf"
-  },
-  {
-    "id": "cdc-vis-flu",
-    "title": "Influenza (Flu) Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/flu.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines",
-      "influenza"
-    ],
-    "filename": "cdc-vis-flu.pdf"
-  },
-  {
-    "id": "cdc-vis-hep-a",
-    "title": "Hepatitis A Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hep-a.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines",
-      "liver"
-    ],
-    "filename": "cdc-vis-hep-a.pdf"
-  },
-  {
-    "id": "cdc-vis-hep-b",
-    "title": "Hepatitis B Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hep-b.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines",
-      "liver"
-    ],
-    "filename": "cdc-vis-hep-b.pdf"
-  },
-  {
-    "id": "cdc-vis-hib",
-    "title": "Hib Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hib.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-hib.pdf"
-  },
-  {
-    "id": "cdc-vis-hpv",
-    "title": "HPV Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hpv.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-hpv.pdf"
-  },
-  {
-    "id": "cdc-vis-ipv",
-    "title": "Polio Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/ipv.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-ipv.pdf"
-  },
-  {
-    "id": "cdc-vis-japanese-encephalitis",
-    "title": "Japanese Encephalitis Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/je-ixiaro.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-japanese-encephalitis.pdf"
-  },
-  {
-    "id": "cdc-vis-mening",
-    "title": "Meningococcal ACWY Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mening.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-mening.pdf"
-  },
-  {
-    "id": "cdc-vis-mmr",
-    "title": "MMR Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mmr.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-mmr.pdf"
-  },
-  {
-    "id": "cdc-vis-mmrv",
-    "title": "MMRV Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mmrv.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-mmrv.pdf"
-  },
-  {
-    "id": "cdc-vis-multi",
-    "title": "Multi-vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/multi.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-multi.pdf"
-  },
-  {
-    "id": "cdc-vis-pcv",
-    "title": "Pneumococcal Conjugate Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/pcv.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-pcv.pdf"
-  },
-  {
-    "id": "cdc-vis-ppsv",
-    "title": "Pneumococcal Polysaccharide Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/ppv.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-ppsv.pdf"
-  },
-  {
-    "id": "cdc-vis-rabies",
-    "title": "Rabies Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rabies.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-rabies.pdf"
-  },
-  {
-    "id": "cdc-vis-rotavirus",
-    "title": "Rotavirus Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rotavirus.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-rotavirus.pdf"
-  },
-  {
-    "id": "cdc-vis-rsv",
-    "title": "RSV Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rsv.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-rsv.pdf"
-  },
-  {
-    "id": "cdc-vis-shingles",
-    "title": "Recombinant Zoster (Shingles) Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/shingles-recombinant.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-shingles.pdf"
-  },
-  {
-    "id": "cdc-vis-smallpox",
-    "title": "Smallpox/Monkeypox Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/smallpox-monkeypox.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-smallpox.pdf"
-  },
-  {
-    "id": "cdc-vis-td",
-    "title": "Td Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/td.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-td.pdf"
-  },
-  {
-    "id": "cdc-vis-tdap",
-    "title": "Tdap Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/tdap.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-tdap.pdf"
-  },
-  {
-    "id": "cdc-vis-typhoid",
-    "title": "Typhoid Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/typhoid.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-typhoid.pdf"
-  },
-  {
-    "id": "cdc-vis-varicella",
-    "title": "Varicella (Chickenpox) Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/varicella.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-varicella.pdf"
-  },
-  {
-    "id": "cdc-vis-yellow-fever",
-    "title": "Yellow Fever Vaccine VIS",
-    "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/yf.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "vaccines"
-    ],
-    "filename": "cdc-vis-yellow-fever.pdf"
-  },
-  {
-    "id": "nhlbi-copd",
-    "title": "COPD: Learn More Breathe Better",
-    "url": "https://www.nhlbi.nih.gov/files/docs/public/lung/copd-atrisk.pdf",
-    "agency": "NHLBI/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "copd"
-    ],
-    "filename": "nhlbi-copd.pdf"
-  },
-  {
-    "id": "nhlbi-dash",
-    "title": "Your Guide to Lowering Your Blood Pressure With DASH",
-    "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf",
-    "agency": "NHLBI/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "hypertension",
-      "nutrition"
-    ],
-    "filename": "nhlbi-dash.pdf"
-  },
-  {
-    "id": "nhlbi-physical-activity",
-    "title": "Your Guide to Physical Activity and Your Heart",
-    "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/phy_active.pdf",
-    "agency": "NHLBI/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "heart",
-      "nutrition"
-    ],
-    "filename": "nhlbi-physical-activity.pdf"
-  },
-  {
-    "id": "nhlbi-sleep",
-    "title": "Your Guide to Healthy Sleep",
-    "url": "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf",
-    "agency": "NHLBI/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "sleep"
-    ],
-    "filename": "nhlbi-sleep.pdf"
-  },
-  {
-    "id": "niddk-4-steps-diabetes",
-    "title": "4 Steps to Manage Your Diabetes for Life",
-    "url": "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
-    "agency": "NIDDK/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "diabetes"
-    ],
-    "filename": "niddk-4-steps-diabetes.pdf"
-  },
-  {
-    "id": "niddk-bladder-women",
-    "title": "What I need to know about Bladder Control for Women",
-    "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/bcw_508.pdf",
-    "agency": "NIDDK/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "urologic"
-    ],
-    "filename": "niddk-bladder-women.pdf"
-  },
-  {
-    "id": "niddk-eating-diabetes",
-    "title": "What I need to know about Eating and Diabetes",
-    "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/Eating_Diabetes_508.pdf",
-    "agency": "NIDDK/NIH",
-    "license": "US government work \u2014 public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
-    "topics": [
-      "diabetes",
-      "nutrition"
-    ],
-    "filename": "niddk-eating-diabetes.pdf"
-  },
-  {
-    "id": "cdc-hepatitis-c-facts",
-    "title": "Hepatitis C General Information",
-    "url": "https://www.cdc.gov/hepatitis/hcv/pdfs/hepcgeneralfactsheet.pdf",
-    "agency": "CDC",
-    "license": "US government work \u2014 public domain / freely reusable federal content",
-    "topics": [
-      "liver",
-      "infectious"
-    ],
-    "filename": "cdc-hepatitis-c-facts.pdf"
-  },
-  {
-    "id": "dietary-guidelines-2020",
-    "title": "Dietary Guidelines for Americans 2020-2025",
-    "url": "https://www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf",
-    "agency": "US Federal",
-    "license": "US government work \u2014 public domain / freely reusable federal content",
-    "topics": [
-      "nutrition"
-    ],
-    "filename": "dietary-guidelines-2020.pdf"
-  },
-  {
-    "id": "fda-trans-fat",
-    "title": "Trans Fat",
-    "url": "https://www.fda.gov/media/129482/download",
-    "agency": "US Federal",
-    "license": "US government work \u2014 public domain / freely reusable federal content",
-    "topics": [
-      "nutrition"
-    ],
-    "filename": "fda-trans-fat.pdf"
-  },
-  {
-    "id": "niddk-diarrhea",
-    "title": "What I need to know about Diarrhea",
-    "url": "https://web.archive.org/web/20201101000000id_/https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/wintkadiarrhea_508.pdf",
-    "agency": "NIDDK/NIH (via Internet Archive)",
-    "license": "US government work \u2014 public domain / freely reusable federal content",
-    "topics": [
-      "digestive"
-    ],
-    "filename": "niddk-diarrhea.pdf"
-  },
-  {
-    "id": "niddk-lactose",
-    "title": "What I need to know about Lactose Intolerance",
-    "url": "https://web.archive.org/web/20201101000000id_/https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/lactoseintolerance_508.pdf",
-    "agency": "NIDDK/NIH (via Internet Archive)",
-    "license": "US government work \u2014 public domain / freely reusable federal content",
-    "topics": [
-      "digestive"
-    ],
-    "filename": "niddk-lactose.pdf"
-  },
-  {
-    "id": "niddk-kidneys-work",
-    "title": "Your Kidneys and How They Work",
-    "url": "https://web.archive.org/web/20191201000000id_/https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/yourkidneys_508.pdf",
-    "agency": "NIDDK/NIH (via Internet Archive)",
-    "license": "US government work \u2014 public domain / freely reusable federal content",
-    "topics": [
-      "kidney"
-    ],
-    "filename": "niddk-kidneys-work.pdf"
-  }
+ {
+  "id": "cdc-asthma-facts",
+  "title": "Asthma Facts",
+  "url": "https://www.cdc.gov/asthma/pdfs/asthma_facts_program_grantees.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "asthma"
+  ],
+  "filename": "cdc-asthma-facts.pdf"
+ },
+ {
+  "id": "cdc-colorectal",
+  "title": "Colorectal Cancer Screening Fact Sheet",
+  "url": "https://www.cdc.gov/cancer/colorectal/pdf/colorectal-cancer-screening-fact-sheet-508.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "cancer"
+  ],
+  "filename": "cdc-colorectal.pdf"
+ },
+ {
+  "id": "cdc-flu-recommendations-2025",
+  "title": "ACIP Influenza Vaccine Recommendations Summary 2025-26",
+  "url": "https://www.cdc.gov/flu/media/pdfs/2025-2026-summary-of-recommendations.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "influenza",
+   "vaccines"
+  ],
+  "filename": "cdc-flu-recommendations-2025.pdf"
+ },
+ {
+  "id": "cdc-protect-circle-life",
+  "title": "Protect the Circle of Life Flu Fact Sheet",
+  "url": "https://www.cdc.gov/flu-resources/media/pdfs/2024/07/protect_circle_life_factsheet.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "influenza"
+  ],
+  "filename": "cdc-protect-circle-life.pdf"
+ },
+ {
+  "id": "cdc-treating-flu",
+  "title": "Treating Influenza (Flu)",
+  "url": "https://www.cdc.gov/flu/media/pdfs/2024/09/treating-influenza.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "influenza",
+   "asthma",
+   "diabetes"
+  ],
+  "filename": "cdc-treating-flu.pdf"
+ },
+ {
+  "id": "cdc-vis-anthrax",
+  "title": "Anthrax Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/anthrax.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-anthrax.pdf"
+ },
+ {
+  "id": "cdc-vis-cholera",
+  "title": "Cholera Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/cholera.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-cholera.pdf"
+ },
+ {
+  "id": "cdc-vis-covid",
+  "title": "COVID-19 Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/covid-19.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines",
+   "covid"
+  ],
+  "filename": "cdc-vis-covid.pdf"
+ },
+ {
+  "id": "cdc-vis-denvaxia",
+  "title": "Dengue Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/dengue.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-denvaxia.pdf"
+ },
+ {
+  "id": "cdc-vis-dtap",
+  "title": "DTaP Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/dtap.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-dtap.pdf"
+ },
+ {
+  "id": "cdc-vis-flu",
+  "title": "Influenza (Flu) Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/flu.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines",
+   "influenza"
+  ],
+  "filename": "cdc-vis-flu.pdf"
+ },
+ {
+  "id": "cdc-vis-hep-a",
+  "title": "Hepatitis A Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hep-a.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines",
+   "liver"
+  ],
+  "filename": "cdc-vis-hep-a.pdf"
+ },
+ {
+  "id": "cdc-vis-hep-b",
+  "title": "Hepatitis B Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hep-b.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines",
+   "liver"
+  ],
+  "filename": "cdc-vis-hep-b.pdf"
+ },
+ {
+  "id": "cdc-vis-hib",
+  "title": "Hib Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hib.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-hib.pdf"
+ },
+ {
+  "id": "cdc-vis-hpv",
+  "title": "HPV Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/hpv.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-hpv.pdf"
+ },
+ {
+  "id": "cdc-vis-ipv",
+  "title": "Polio Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/ipv.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-ipv.pdf"
+ },
+ {
+  "id": "cdc-vis-japanese-encephalitis",
+  "title": "Japanese Encephalitis Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/je-ixiaro.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-japanese-encephalitis.pdf"
+ },
+ {
+  "id": "cdc-vis-mening",
+  "title": "Meningococcal ACWY Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mening.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-mening.pdf"
+ },
+ {
+  "id": "cdc-vis-mmr",
+  "title": "MMR Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mmr.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-mmr.pdf"
+ },
+ {
+  "id": "cdc-vis-mmrv",
+  "title": "MMRV Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/mmrv.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-mmrv.pdf"
+ },
+ {
+  "id": "cdc-vis-multi",
+  "title": "Multi-vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/multi.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-multi.pdf"
+ },
+ {
+  "id": "cdc-vis-pcv",
+  "title": "Pneumococcal Conjugate Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/pcv.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-pcv.pdf"
+ },
+ {
+  "id": "cdc-vis-ppsv",
+  "title": "Pneumococcal Polysaccharide Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/ppv.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-ppsv.pdf"
+ },
+ {
+  "id": "cdc-vis-rabies",
+  "title": "Rabies Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rabies.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-rabies.pdf"
+ },
+ {
+  "id": "cdc-vis-rotavirus",
+  "title": "Rotavirus Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rotavirus.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-rotavirus.pdf"
+ },
+ {
+  "id": "cdc-vis-rsv",
+  "title": "RSV Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/rsv.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-rsv.pdf"
+ },
+ {
+  "id": "cdc-vis-shingles",
+  "title": "Recombinant Zoster (Shingles) Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/shingles-recombinant.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-shingles.pdf"
+ },
+ {
+  "id": "cdc-vis-smallpox",
+  "title": "Smallpox/Monkeypox Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/smallpox-monkeypox.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-smallpox.pdf"
+ },
+ {
+  "id": "cdc-vis-td",
+  "title": "Td Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/td.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-td.pdf"
+ },
+ {
+  "id": "cdc-vis-tdap",
+  "title": "Tdap Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/tdap.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-tdap.pdf"
+ },
+ {
+  "id": "cdc-vis-typhoid",
+  "title": "Typhoid Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/typhoid.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-typhoid.pdf"
+ },
+ {
+  "id": "cdc-vis-varicella",
+  "title": "Varicella (Chickenpox) Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/varicella.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-varicella.pdf"
+ },
+ {
+  "id": "cdc-vis-yellow-fever",
+  "title": "Yellow Fever Vaccine VIS",
+  "url": "https://www.cdc.gov/vaccines/hcp/vis/vis-statements/yf.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "vaccines"
+  ],
+  "filename": "cdc-vis-yellow-fever.pdf"
+ },
+ {
+  "id": "nhlbi-copd",
+  "title": "COPD: Learn More Breathe Better",
+  "url": "https://www.nhlbi.nih.gov/files/docs/public/lung/copd-atrisk.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "copd"
+  ],
+  "filename": "nhlbi-copd.pdf"
+ },
+ {
+  "id": "nhlbi-dash",
+  "title": "Your Guide to Lowering Your Blood Pressure With DASH",
+  "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/new_dash.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "hypertension",
+   "nutrition"
+  ],
+  "filename": "nhlbi-dash.pdf"
+ },
+ {
+  "id": "nhlbi-physical-activity",
+  "title": "Your Guide to Physical Activity and Your Heart",
+  "url": "https://www.nhlbi.nih.gov/files/docs/public/heart/phy_active.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "heart",
+   "nutrition"
+  ],
+  "filename": "nhlbi-physical-activity.pdf"
+ },
+ {
+  "id": "nhlbi-sleep",
+  "title": "Your Guide to Healthy Sleep",
+  "url": "https://www.nhlbi.nih.gov/files/docs/public/sleep/healthy_sleep.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "sleep"
+  ],
+  "filename": "nhlbi-sleep.pdf"
+ },
+ {
+  "id": "niddk-4-steps-diabetes",
+  "title": "4 Steps to Manage Your Diabetes for Life",
+  "url": "https://www.niddk.nih.gov/-/media/Files/Health-Information/Health-Professionals/Diabetes/health-care-professionals/4StepsToManageDiabetes-English_508.pdf",
+  "agency": "NIDDK/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "diabetes"
+  ],
+  "filename": "niddk-4-steps-diabetes.pdf"
+ },
+ {
+  "id": "niddk-bladder-women",
+  "title": "What I need to know about Bladder Control for Women",
+  "url": "https://www.niddk.nih.gov/-/media/Files/Urologic-Diseases/bcw_508.pdf",
+  "agency": "NIDDK/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "urologic"
+  ],
+  "filename": "niddk-bladder-women.pdf"
+ },
+ {
+  "id": "niddk-eating-diabetes",
+  "title": "What I need to know about Eating and Diabetes",
+  "url": "https://www.niddk.nih.gov/-/media/Files/Diabetes/Eating_Diabetes_508.pdf",
+  "agency": "NIDDK/NIH",
+  "license": "US government work — public domain (CDC / NIH / NIDDK / NHLBI / FDA)",
+  "topics": [
+   "diabetes",
+   "nutrition"
+  ],
+  "filename": "niddk-eating-diabetes.pdf"
+ },
+ {
+  "id": "cdc-hepatitis-c-facts",
+  "title": "Hepatitis C General Information",
+  "url": "https://www.cdc.gov/hepatitis/hcv/pdfs/hepcgeneralfactsheet.pdf",
+  "agency": "CDC",
+  "license": "US government work — public domain / freely reusable federal content",
+  "topics": [
+   "liver",
+   "infectious"
+  ],
+  "filename": "cdc-hepatitis-c-facts.pdf"
+ },
+ {
+  "id": "dietary-guidelines-2020",
+  "title": "Dietary Guidelines for Americans 2020-2025",
+  "url": "https://www.dietaryguidelines.gov/sites/default/files/2021-03/Dietary_Guidelines_for_Americans-2020-2025.pdf",
+  "agency": "US Federal",
+  "license": "US government work — public domain / freely reusable federal content",
+  "topics": [
+   "nutrition"
+  ],
+  "filename": "dietary-guidelines-2020.pdf"
+ },
+ {
+  "id": "fda-trans-fat",
+  "title": "Trans Fat",
+  "url": "https://www.fda.gov/media/129482/download",
+  "agency": "US Federal",
+  "license": "US government work — public domain / freely reusable federal content",
+  "topics": [
+   "nutrition"
+  ],
+  "filename": "fda-trans-fat.pdf"
+ },
+ {
+  "id": "niddk-diarrhea",
+  "title": "What I need to know about Diarrhea",
+  "url": "https://web.archive.org/web/20201101000000id_/https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/wintkadiarrhea_508.pdf",
+  "agency": "NIDDK/NIH (via Internet Archive)",
+  "license": "US government work — public domain / freely reusable federal content",
+  "topics": [
+   "digestive"
+  ],
+  "filename": "niddk-diarrhea.pdf"
+ },
+ {
+  "id": "niddk-lactose",
+  "title": "What I need to know about Lactose Intolerance",
+  "url": "https://web.archive.org/web/20201101000000id_/https://www.niddk.nih.gov/-/media/Files/Digestive-Diseases/lactoseintolerance_508.pdf",
+  "agency": "NIDDK/NIH (via Internet Archive)",
+  "license": "US government work — public domain / freely reusable federal content",
+  "topics": [
+   "digestive"
+  ],
+  "filename": "niddk-lactose.pdf"
+ },
+ {
+  "id": "niddk-kidneys-work",
+  "title": "Your Kidneys and How They Work",
+  "url": "https://web.archive.org/web/20191201000000id_/https://www.niddk.nih.gov/-/media/Files/Kidney-Disease/yourkidneys_508.pdf",
+  "agency": "NIDDK/NIH (via Internet Archive)",
+  "license": "US government work — public domain / freely reusable federal content",
+  "topics": [
+   "kidney"
+  ],
+  "filename": "niddk-kidneys-work.pdf"
+ },
+ {
+  "id": "nimh-disruptive-mood-dysregulation-disorder-the-basics-1",
+  "title": "disruptive mood dysregulation disorder the basics 1",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/disruptive-mood-dysregulation-disorder/disruptive-mood-dysregulation-disorder-the-basics_1.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-disruptive-mood-dysregulation-disorder-the-basics-1.pdf"
+ },
+ {
+  "id": "nimh-5-action-steps-help-someone-having-thoughts-suicide",
+  "title": "5 action steps help someone having thoughts suicide",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/5-action-steps-help-someone-having-thoughts-suicide.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-5-action-steps-help-someone-having-thoughts-suicide.pdf"
+ },
+ {
+  "id": "nimh-adhd-in-adults-four-things-to-know",
+  "title": "adhd in adults four things to know",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/adhd-in-adults-four-things-to-know.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-adhd-in-adults-four-things-to-know.pdf"
+ },
+ {
+  "id": "nimh-adhd-2024",
+  "title": "adhd 2024",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/adhd-2024.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-adhd-2024.pdf"
+ },
+ {
+  "id": "nimh-autism-spectrum-disorder",
+  "title": "autism spectrum disorder",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/autism-spectrum-disorder/autism-spectrum-disorder.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-autism-spectrum-disorder.pdf"
+ },
+ {
+  "id": "nimh-bipolar-disorder",
+  "title": "bipolar disorder",
+  "url": "https://www.nimh.nih.gov/sites/default/files/health/publications/bipolar-disorder/bipolar-disorder.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-bipolar-disorder.pdf"
+ },
+ {
+  "id": "nimh-bipolar-disorder-in-children-and-teens",
+  "title": "bipolar disorder in children and teens",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/bipolar-disorder-in-children-and-teens/bipolar-disorder-in-children-and-teens.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-bipolar-disorder-in-children-and-teens.pdf"
+ },
+ {
+  "id": "nimh-bipolar-disorder-in-teens-and-young-adults",
+  "title": "bipolar disorder in teens and young adults",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/bipolar-disorder-in-children-and-teens/bipolar-disorder-in-teens-and-young-adults.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-bipolar-disorder-in-teens-and-young-adults.pdf"
+ },
+ {
+  "id": "nimh-children-and-mental-health",
+  "title": "children and mental health",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/children-and-mental-health/children-and-mental-health.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-children-and-mental-health.pdf"
+ },
+ {
+  "id": "nimh-clinical-research-trials-you-questions-answers",
+  "title": "clinical research trials you questions answers",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/clinical-research-trials-and-you-questions-and-answers/clinical-research-trials-you-questions-answers.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-clinical-research-trials-you-questions-answers.pdf"
+ },
+ {
+  "id": "nimh-depression",
+  "title": "depression",
+  "url": "https://www.nimh.nih.gov/sites/default/files/health/publications/depression/depression.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-depression.pdf"
+ },
+ {
+  "id": "nimh-depression-women-508",
+  "title": "depression women 508",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/depression-in-women/depression-women_508.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-depression-women-508.pdf"
+ },
+ {
+  "id": "nimh-eating-disorders-what-you-need-to-know",
+  "title": "eating disorders what you need to know",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/eating-disorders/eating-disorders-what-you-need-to-know.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-eating-disorders-what-you-need-to-know.pdf"
+ },
+ {
+  "id": "nimh-frequently-asked-questions-about-suicide",
+  "title": "frequently asked questions about suicide",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/suicide-faq/frequently-asked-questions-about-suicide.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-frequently-asked-questions-about-suicide.pdf"
+ },
+ {
+  "id": "nimh-helping-children-and-adolescents-cope-with-traumatic-events",
+  "title": "helping children and adolescents cope with traumatic events",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/helping-children-and-adolescents-cope-with-disasters-and-other-traumatic-events/helping-children-and-adolescents-cope-with-traumatic-events.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-helping-children-and-adolescents-cope-with-traumatic-events.pdf"
+ },
+ {
+  "id": "nimh-im-so-stressed-out",
+  "title": "Im So Stressed Out",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/so-stressed-out-fact-sheet/Im-So-Stressed-Out.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-im-so-stressed-out.pdf"
+ },
+ {
+  "id": "nimh-so-stressed-out-infographic",
+  "title": "so stressed out infographic",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/so-stressed-out-infographic/so-stressed-out-infographic.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-so-stressed-out-infographic.pdf"
+ },
+ {
+  "id": "nimh-lets-talk-about-eating-disorders",
+  "title": "lets talk about eating disorders",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/lets-talk-about-eating-disorders/lets-talk-about-eating-disorders.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-lets-talk-about-eating-disorders.pdf"
+ },
+ {
+  "id": "nimh-looking-at-my-genes-what-can-they-tell-me-about-my-mental-he",
+  "title": "looking at my genes what can they tell me about my mental health",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/looking-at-my-genes/looking-at-my-genes-what-can-they-tell-me-about-my-mental-health.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-looking-at-my-genes-what-can-they-tell-me-about-my-mental-he.pdf"
+ },
+ {
+  "id": "nimh-obsessive-compulsive-disorder-508",
+  "title": "obsessive compulsive disorder 508",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-take-over/obsessive-compulsive-disorder-508.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-obsessive-compulsive-disorder-508.pdf"
+ },
+ {
+  "id": "nimh-perinatal-depression",
+  "title": "perinatal depression",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/perinatal-depression.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-perinatal-depression.pdf"
+ },
+ {
+  "id": "nimh-post-traumatic-stress-disorder-1",
+  "title": "post traumatic stress disorder 1",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/post-traumatic-stress-disorder-ptsd/post-traumatic-stress-disorder_1.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-post-traumatic-stress-disorder-1.pdf"
+ },
+ {
+  "id": "nimh-schizophrenia-1",
+  "title": "schizophrenia 1",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/schizophrenia/schizophrenia_1.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-schizophrenia-1.pdf"
+ },
+ {
+  "id": "nimh-seasonal-affective-disorder-508",
+  "title": "seasonal affective disorder 508",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/seasonal-affective-disorder/seasonal-affective-disorder-508.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-seasonal-affective-disorder-508.pdf"
+ },
+ {
+  "id": "nimh-seasonal-affective-disorder-more-than-the-winter-blues",
+  "title": "seasonal affective disorder more than the winter blues",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/seasonal-affective-disorder/seasonal_affective_disorder_more_than_the_winter_blues.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-seasonal-affective-disorder-more-than-the-winter-blues.pdf"
+ },
+ {
+  "id": "nimh-teen-depression-more-than-just-moodiness-2022",
+  "title": "Teen Depression More Than Just Moodiness 2022",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/teen-depression/Teen_Depression_More_Than_Just_Moodiness_2022.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-teen-depression-more-than-just-moodiness-2022.pdf"
+ },
+ {
+  "id": "nimh-teen-brain-7-things-to-know",
+  "title": "teen brain 7 things to know",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/the-teen-brain-7-things-to-know/teen-brain-7-things-to-know.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-teen-brain-7-things-to-know.pdf"
+ },
+ {
+  "id": "nimh-tips-for-talking-with-a-health-care-provider-about-your-ment",
+  "title": "tips for talking with a health care provider about your mental health 1",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/tips-for-talking-with-your-health-care-provider/tips-for-talking-with-a-health-care-provider-about-your-mental-health_1.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-tips-for-talking-with-a-health-care-provider-about-your-ment.pdf"
+ },
+ {
+  "id": "nimh-23-mh-8110-understanding-psychosis",
+  "title": "23 MH 8110 Understanding Psychosis",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/understanding-psychosis/23-MH-8110-Understanding-Psychosis.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-23-mh-8110-understanding-psychosis.pdf"
+ },
+ {
+  "id": "nimh-understanding-link-between-chronic-disease-depression",
+  "title": "understanding link between chronic disease depression",
+  "url": "https://www.nimh.nih.gov/sites/default/files/health/publications/chronic-illness-mental-health/understanding-link-between-chronic-disease-depression.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-understanding-link-between-chronic-disease-depression.pdf"
+ },
+ {
+  "id": "nimh-warning-signs-of-suicide",
+  "title": "warning signs of suicide",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/warning-signs-of-suicide/warning-signs-of-suicide.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-warning-signs-of-suicide.pdf"
+ },
+ {
+  "id": "nimh-common-types-eating-disorders",
+  "title": "common types eating disorders",
+  "url": "https://www.nimh.nih.gov/sites/default/files/documents/health/publications/lets-talk-about-eating-disorders/common-types-eating-disorders.pdf",
+  "agency": "NIMH/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nimh-common-types-eating-disorders.pdf"
+ },
+ {
+  "id": "nci-children-with-cancer",
+  "title": "children with cancer",
+  "url": "https://www.cancer.gov/publications/patient-education/children-with-cancer.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-children-with-cancer.pdf"
+ },
+ {
+  "id": "nci-crs",
+  "title": "crs",
+  "url": "https://www.cancer.gov/publications/patient-education/crs.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-crs.pdf"
+ },
+ {
+  "id": "nci-advancedcancer",
+  "title": "advancedcancer",
+  "url": "https://www.cancer.gov/publications/patient-education/advancedcancer.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-advancedcancer.pdf"
+ },
+ {
+  "id": "nci-takingtime",
+  "title": "takingtime",
+  "url": "https://www.cancer.gov/publications/patient-education/takingtime.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-takingtime.pdf"
+ },
+ {
+  "id": "nci-when-your-sibling-has-cancer",
+  "title": "when your sibling has cancer",
+  "url": "https://www.cancer.gov/publications/patient-education/when-your-sibling-has-cancer.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-when-your-sibling-has-cancer.pdf"
+ },
+ {
+  "id": "nci-when-your-parent-has-cancer",
+  "title": "when your parent has cancer",
+  "url": "https://www.cancer.gov/publications/patient-education/when-your-parent-has-cancer.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-when-your-parent-has-cancer.pdf"
+ },
+ {
+  "id": "nci-when-someone-you-love-is-treated",
+  "title": "when someone you love is treated",
+  "url": "https://www.cancer.gov/publications/patient-education/when-someone-you-love-is-treated.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-when-someone-you-love-is-treated.pdf"
+ },
+ {
+  "id": "nci-understanding-breast-changes",
+  "title": "understanding breast changes",
+  "url": "https://www.cancer.gov/types/breast/breast-changes/understanding-breast-changes.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-understanding-breast-changes.pdf"
+ },
+ {
+  "id": "nci-understanding-cervical-changes",
+  "title": "understanding cervical changes",
+  "url": "https://www.cancer.gov/types/cervical/screening/abnormal-hpv-pap-test-results/understanding-cervical-changes.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-understanding-cervical-changes.pdf"
+ },
+ {
+  "id": "nci-life-after-treatment",
+  "title": "life after treatment",
+  "url": "https://www.cancer.gov/publications/patient-education/life-after-treatment.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-life-after-treatment.pdf"
+ },
+ {
+  "id": "nci-facing-forward",
+  "title": "facing forward",
+  "url": "https://www.cancer.gov/publications/patient-education/facing-forward.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-facing-forward.pdf"
+ },
+ {
+  "id": "nci-chemotherapy-and-you",
+  "title": "chemotherapy and you",
+  "url": "https://www.cancer.gov/publications/patient-education/chemotherapy-and-you.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-chemotherapy-and-you.pdf"
+ },
+ {
+  "id": "nci-eatinghints",
+  "title": "eatinghints",
+  "url": "https://www.cancer.gov/publications/patient-education/eatinghints.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-eatinghints.pdf"
+ },
+ {
+  "id": "nci-paincontrol",
+  "title": "paincontrol",
+  "url": "https://www.cancer.gov/publications/patient-education/paincontrol.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-paincontrol.pdf"
+ },
+ {
+  "id": "nci-radiation-therapy-and-you",
+  "title": "radiation therapy and you",
+  "url": "https://www.cancer.gov/publications/patient-education/radiation-therapy-and-you.pdf",
+  "agency": "NCI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nci-radiation-therapy-and-you.pdf"
+ },
+ {
+  "id": "nhlbi-nhlbi-bddep-fact-sheet-thalassemia-508c",
+  "title": "nhlbi bddep fact sheet thalassemia 508c",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/nhlbi-bddep-fact-sheet-thalassemia-508c.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-nhlbi-bddep-fact-sheet-thalassemia-508c.pdf"
+ },
+ {
+  "id": "nhlbi-what-is-sickle-cell-trait",
+  "title": "what is sickle cell trait",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/what-is-sickle-cell-trait.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-what-is-sickle-cell-trait.pdf"
+ },
+ {
+  "id": "nhlbi-nhlbi-bddep-hemophilia-fact-sheet-web-508c",
+  "title": "nhlbi bddep hemophilia fact sheet web 508c",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/nhlbi-bddep-hemophilia-fact-sheet-web-508c.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-nhlbi-bddep-hemophilia-fact-sheet-web-508c.pdf"
+ },
+ {
+  "id": "nhlbi-copd-caregiverstoolkit-managing-copd",
+  "title": "COPD CaregiversToolkit Managing COPD",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/COPD-CaregiversToolkit-Managing-COPD.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-caregiverstoolkit-managing-copd.pdf"
+ },
+ {
+  "id": "nhlbi-copd-caregiverstoolkit-managing-the-home",
+  "title": "COPD CaregiversToolkit Managing the Home",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/COPD-CaregiversToolkit-Managing-the-Home.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-caregiverstoolkit-managing-the-home.pdf"
+ },
+ {
+  "id": "nhlbi-copd-caregiverstoolkit-visiting-the-doctor",
+  "title": "COPD CaregiversToolkit Visiting the Doctor",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/COPD-CaregiversToolkit-Visiting-the-Doctor.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-caregiverstoolkit-visiting-the-doctor.pdf"
+ },
+ {
+  "id": "nhlbi-copd-caregiverstoolkit-helping-after-flare-up",
+  "title": "COPD CaregiversToolkit Helping After Flare Up",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/COPD-CaregiversToolkit-Helping-After-Flare-Up.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-caregiverstoolkit-helping-after-flare-up.pdf"
+ },
+ {
+  "id": "nhlbi-copd-caregiverstoolkit-taking-care-of-self",
+  "title": "COPD CaregiversToolkit Taking Care of Self",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/COPD-CaregiversToolkit-Taking-Care-of-Self.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-caregiverstoolkit-taking-care-of-self.pdf"
+ },
+ {
+  "id": "nhlbi-copd-caregivers-toolkit",
+  "title": "copd caregivers toolkit",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/copd-caregivers-toolkit.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-caregivers-toolkit.pdf"
+ },
+ {
+  "id": "nhlbi-blood-donation-infographic",
+  "title": "blood donation infographic",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/blood_donation_infographic.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-blood-donation-infographic.pdf"
+ },
+ {
+  "id": "nhlbi-talking-with-healthcare-provider-fact-sheet",
+  "title": "talking with healthcare provider fact sheet",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/talking_with_healthcare_provider_fact_sheet.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-talking-with-healthcare-provider-fact-sheet.pdf"
+ },
+ {
+  "id": "nhlbi-copd-national-action-plan-at-a-glance",
+  "title": "copd national action plan at a glance",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/copd_national_action_plan_at_a_glance.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-national-action-plan-at-a-glance.pdf"
+ },
+ {
+  "id": "nhlbi-copd-portraits-infographic",
+  "title": "copd portraits infographic",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/copd_portraits_infographic.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-portraits-infographic.pdf"
+ },
+ {
+  "id": "nhlbi-take-action-on-copd-fact-sheet",
+  "title": "take action on copd fact sheet",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/take_action_on_copd_fact_sheet.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-take-action-on-copd-fact-sheet.pdf"
+ },
+ {
+  "id": "nhlbi-yhyl-heart-manual-book-eng",
+  "title": "yhyl heart manual book eng",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/yhyl-heart-manual-book-eng.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-yhyl-heart-manual-book-eng.pdf"
+ },
+ {
+  "id": "nhlbi-yhyl-promises-for-healthy-hearts-booklet",
+  "title": "yhyl promises for healthy hearts booklet",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/yhyl-promises-for-healthy-hearts-booklet.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-yhyl-promises-for-healthy-hearts-booklet.pdf"
+ },
+ {
+  "id": "nhlbi-managing-asthma-every-day-infographic",
+  "title": "managing asthma every day infographic",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/managing_asthma_every_day_infographic.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-managing-asthma-every-day-infographic.pdf"
+ },
+ {
+  "id": "nhlbi-sickle-cell-disease-milestones-0",
+  "title": "sickle cell disease milestones 0",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/sickle_cell_disease_milestones_0.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-sickle-cell-disease-milestones-0.pdf"
+ },
+ {
+  "id": "nhlbi-tlc-508-0",
+  "title": "tlc 508 0",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/tlc-508_0.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-tlc-508-0.pdf"
+ },
+ {
+  "id": "nhlbi-copd-and-smoking-plan-to-quit-brochure",
+  "title": "copd and smoking plan to quit brochure",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/copd_and_smoking_plan_to_quit_brochure.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-copd-and-smoking-plan-to-quit-brochure.pdf"
+ },
+ {
+  "id": "nhlbi-25-ways-take-part-in-heart-month-factsheet-0",
+  "title": "25 Ways Take Part in Heart Month Factsheet 0",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/25_Ways_Take_Part_in_Heart_Month_Factsheet_0.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-25-ways-take-part-in-heart-month-factsheet-0.pdf"
+ },
+ {
+  "id": "nhlbi-hydroxyurea-use-for-sickle-cell-disease",
+  "title": "hydroxyurea use for sickle cell disease",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/hydroxyurea_use_for_sickle_cell_disease.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-hydroxyurea-use-for-sickle-cell-disease.pdf"
+ },
+ {
+  "id": "nhlbi-the-truth-about-hispanic-latina-women-and-heart-disease-fact",
+  "title": "The Truth about Hispanic Latina Women and Heart Disease Factsheet",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/The_Truth_about_Hispanic_Latina_Women_and_Heart_Disease_Factsheet.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-the-truth-about-hispanic-latina-women-and-heart-disease-fact.pdf"
+ },
+ {
+  "id": "nhlbi-lung-basics-sleep-fact-sheet",
+  "title": "lung basics sleep fact sheet",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/lung_basics_sleep_fact_sheet.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-lung-basics-sleep-fact-sheet.pdf"
+ },
+ {
+  "id": "nhlbi-take-action-for-your-heart-get-started-factsheet-20-282-29",
+  "title": "Take Action For Your Heart Get Started Factsheet%20%282%29",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/Take_Action_For_Your_Heart_Get_Started_Factsheet%20%282%29.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-take-action-for-your-heart-get-started-factsheet-20-282-29.pdf"
+ },
+ {
+  "id": "nhlbi-the-truth-20about-20african-20american-20women-20and-20heart",
+  "title": "The Truth %20About %20African %20American %20Women %20and %20Heart %20Disease %20Factsheet 0",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/The_Truth_%20About_%20African_%20American_%20Women_%20and_%20Heart_%20Disease_%20Factsheet_0.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-the-truth-20about-20african-20american-20women-20and-20heart.pdf"
+ },
+ {
+  "id": "nhlbi-08-6346",
+  "title": "08 6346",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/08-6346.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-08-6346.pdf"
+ },
+ {
+  "id": "nhlbi-06-5218",
+  "title": "06 5218",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/06-5218.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-06-5218.pdf"
+ },
+ {
+  "id": "nhlbi-06-5219",
+  "title": "06 5219",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/06-5219.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-06-5219.pdf"
+ },
+ {
+  "id": "nhlbi-05-5274",
+  "title": "05 5274",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/05-5274.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-05-5274.pdf"
+ },
+ {
+  "id": "nhlbi-03-5220-0",
+  "title": "03 5220 0",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/03-5220_0.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-03-5220-0.pdf"
+ },
+ {
+  "id": "nhlbi-02-5215",
+  "title": "02 5215",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/02-5215.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-02-5215.pdf"
+ },
+ {
+  "id": "nhlbi-56-364nfull",
+  "title": "56 364NFULL",
+  "url": "https://www.nhlbi.nih.gov/sites/default/files/publications/56-364NFULL.pdf",
+  "agency": "NHLBI/NIH",
+  "license": "US government work — public domain",
+  "topics": [],
+  "filename": "nhlbi-56-364nfull.pdf"
+ }
 ]

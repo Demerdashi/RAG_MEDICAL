@@ -90,8 +90,11 @@ def info_cmd() -> None:
             "manifest": str(MANIFEST_PATH),
             "pdf_dir": str(PDF_DIR),
             "embedding_model": s.embedding_model,
-            "ollama_host": s.ollama_host,
-            "ollama_model": s.ollama_model,
+            "llm_model": s.anthropic_model,
+            "llm_effort": s.anthropic_effort,
+            "anthropic_api_key_in_env_file": bool(
+                s.anthropic_api_key and s.anthropic_api_key.get_secret_value()
+            ),
             "retrieval_threshold": s.retrieval_threshold,
             "top_k": s.top_k,
         }

@@ -1,11 +1,11 @@
-"""Grounded answer generation via Ollama + refusal gate."""
+"""Grounded answer generation via Claude (Anthropic API) + refusal gate."""
 
 from __future__ import annotations
 
-import json
 from dataclasses import dataclass, field
+from functools import lru_cache
 
-import httpx
+import anthropic
 
 from grounded_assistant.citations import extract_citations
 from grounded_assistant.config import get_settings
@@ -40,7 +40,7 @@ class AnswerResult:
     question: str
     answer: str
     refused: bool
-    refusal_type: str | None  # "uncovered" | "clinical_advice" | None
+    refusal_type: str | None  # "uncovered" | "clinical_advice" | "model_refusal" | None
     retrieved: list[RetrievedChunk] = field(default_factory=list)
     citations: list[str] = field(default_factory=list)
 
@@ -74,7 +74,17 @@ def ask(question: str) -> AnswerResult:
             retrieved=chunks,
         )
 
-    answer = _ollama_generate(q, chunks)
+    answer, model_refused = _claude_generate(q, chunks)
+    if model_refused:
+        # Claude's safety classifiers declined (stop_reason == "refusal"):
+        # surface it as the fixed uncovered refusal so the output stays testable.
+        return AnswerResult(
+            question=q,
+            answer=uncovered_refusal(),
+            refused=True,
+            refusal_type="model_refusal",
+            retrieved=chunks,
+        )
     # Harden: if model drifted into soft refusal / empty, use fixed string
     if not answer.strip() or _looks_like_soft_refusal(answer):
         answer = uncovered_refusal()
@@ -135,7 +145,17 @@ def _format_context(chunks: list[RetrievedChunk]) -> str:
     return "\n---\n".join(blocks)
 
 
-def _ollama_generate(question: str, chunks: list[RetrievedChunk]) -> str:
+@lru_cache(maxsize=1)
+def _get_client() -> anthropic.Anthropic:
+    key = get_settings().anthropic_api_key
+    if key is not None and key.get_secret_value():
+        return anthropic.Anthropic(api_key=key.get_secret_value())
+    # Falls back to ANTHROPIC_API_KEY in the process env or an `ant auth login` profile.
+    return anthropic.Anthropic()
+
+
+def _claude_generate(question: str, chunks: list[RetrievedChunk]) -> tuple[str, bool]:
+    """Return (answer_text, model_refused)."""
     settings = get_settings()
     context = _format_context(chunks)
     user = (
@@ -143,31 +163,39 @@ def _ollama_generate(question: str, chunks: list[RetrievedChunk]) -> str:
         f"Question: {question}\n\n"
         "Answer using only the passages. Cite every sentence as [doc_id p.N]."
     )
-    url = f"{settings.ollama_host.rstrip('/')}/api/chat"
-    payload = {
-        "model": settings.ollama_model,
-        "stream": False,
-        "options": {"temperature": 0.1},
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user},
-        ],
-    }
     try:
-        with httpx.Client(timeout=180.0) as client:
-            resp = client.post(url, json=payload)
-            resp.raise_for_status()
-            data = resp.json()
-    except httpx.HTTPError as exc:
+        # Server-side fallback re-runs the request on another model if a
+        # safety classifier declines (beta; routes by refusal category).
+        response = _get_client().beta.messages.create(
+            model=settings.anthropic_model,
+            max_tokens=4096,
+            system=SYSTEM_PROMPT,
+            messages=[{"role": "user", "content": user}],
+            output_config={"effort": settings.anthropic_effort},
+            betas=["server-side-fallback-2026-07-01"],
+            fallbacks="default",
+        )
+    except anthropic.AuthenticationError as exc:
         raise RuntimeError(
-            f"Ollama request failed ({exc}). "
-            f"Install Ollama, pull '{settings.ollama_model}', "
-            f"and ensure it is running at {settings.ollama_host}."
+            "Anthropic authentication failed. Set ANTHROPIC_API_KEY in .env "
+            "or run `ant auth login`."
         ) from exc
+    except anthropic.RateLimitError as exc:
+        raise RuntimeError(f"Anthropic rate limit hit ({exc.message}). Retry later.") from exc
+    except anthropic.APIStatusError as exc:
+        raise RuntimeError(
+            f"Anthropic API error {exc.status_code}: {exc.message} "
+            f"(request id {exc.request_id})"
+        ) from exc
+    except anthropic.APIConnectionError as exc:
+        raise RuntimeError(f"Could not reach the Anthropic API ({exc}).") from exc
 
-    message = data.get("message") or {}
-    content = message.get("content") or data.get("response") or ""
-    return str(content).strip()
+    if response.stop_reason == "refusal":
+        return "", True
+
+    # Thinking blocks are skipped; only the visible answer text is kept.
+    text = "".join(b.text for b in response.content if b.type == "text")
+    return text.strip(), False
 
 
 def result_to_dict(result: AnswerResult) -> dict:

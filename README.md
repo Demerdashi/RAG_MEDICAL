@@ -31,8 +31,25 @@ cp .env.example .env          # then set ANTHROPIC_API_KEY in .env
 grounded download             # fetch the PDFs in data/manifest.json (~270 MB)
 grounded ingest               # extract, chunk, embed, index into Chroma (~15 min on CPU)
 grounded ask "What are the warning signs of suicide?"
+grounded chat                 # chat in the browser at http://localhost:8501
 grounded eval                 # run the evaluation -> eval/results.md
 ```
+
+## Chat UI
+
+`grounded chat` opens a web chat (Streamlit) at `http://localhost:8501`.
+
+- Every answer shows its citations inline. A **Sources** panel lists each cited
+  document and page with the passage it came from and a link that opens the
+  original PDF at that page.
+- Refusals show the fixed refusal string with a short plain-language note: see a
+  clinician for personal questions, or rephrase for topics the corpus doesn't cover.
+- The sidebar lists what the corpus covers and offers example questions.
+
+The chat calls the same `ask()` function the evaluation scores, so its behavior is
+exactly what the scores describe. Each message is answered on its own: retrieval
+uses only the current question, so a follow-up like "what about its side effects?"
+should name the subject again.
 
 No secrets are committed: `.env` is gitignored, and `.env.example` holds placeholders
 only. If `ANTHROPIC_API_KEY` is empty, the SDK falls back to the shell environment or
@@ -45,6 +62,7 @@ an `ant auth login` profile.
 | `grounded download [--limit N] [--force]` | Downloads every PDF in `data/manifest.json` to `data/pdfs/`, checks each file starts with `%PDF`, and writes `data/download_report.json`. |
 | `grounded ingest` | Extracts text page by page, chunks it, embeds each chunk, and rebuilds the Chroma collection in `data/index/`. |
 | `grounded ask "<question>" [--json]` | Answers with citations or returns a fixed refusal. `--json` adds the retrieved chunks and their scores. |
+| `grounded chat [--port 8501]` | Opens the chat web UI. |
 | `grounded eval` | Runs `eval/questions.jsonl` and writes `eval/results.md` and `eval/results.json`. |
 | `grounded info` | Prints the active configuration. It shows whether a key is set, never the key itself. |
 
@@ -69,7 +87,8 @@ flowchart LR
 
     subgraph ASK["Question path (online, per question)"]
         direction TB
-        Q["grounded ask"] --> R["Retrieve top-k chunks"]
+        UI["grounded chat<br/>Streamlit web UI"] --> Q
+        Q["ask()<br/>also: grounded ask"] --> R["Retrieve top-k chunks"]
         R --> G["Refusal gates + Claude"]
         G --> O["Cited answer<br/>or fixed refusal"]
     end
@@ -134,6 +153,7 @@ src/grounded_assistant/
   generate.py     the refusal gates + Claude call
   citations.py    citation parsing, validation, lexical support check
   evaluate.py     evaluation runner and report
+  app.py          Streamlit chat UI
   cli.py          `grounded` command
 scripts/
   harvest_manifest.py   collect PDF links from agency catalogs into the manifest
@@ -200,6 +220,7 @@ it does.
 | LLM | Claude Opus 5.5 (`claude-opus-5-5`) via the Anthropic SDK, effort `medium` | Reliable at following "answer only from these passages, cite every sentence, otherwise output this exact refusal," which is the core requirement. The first prototype targeted Llama 3.1 8B via Ollama (no API cost), but small local models are less dependable at strict output formats, and every citation or refusal-format slip counts as a wrong answer here. Claude also keeps the setup to one API key with no local model server. Model and effort are configurable in `.env`. |
 | Safety fallback | Anthropic server-side refusal fallback (beta) | If a safety classifier declines a medical question, the API retries it on another model. If every model declines, the assistant returns the fixed uncovered refusal, so output stays testable. |
 | CLI | Typer + Rich | Small, typed command definitions and readable terminal output. |
+| Chat UI | Streamlit | A chat interface in pure Python, with no frontend build step, so it still runs from a fresh clone with one command. Gradio is similar; a FastAPI + JavaScript frontend would mean a second codebase for no gain in an assessment-sized app. |
 
 ## Evaluation
 

@@ -67,6 +67,20 @@ def ask_cmd(
         console.print(format_answer_for_cli(result))
 
 
+@app.command("chat")
+def chat_cmd(
+    port: int = typer.Option(8501, help="Port for the web UI."),
+) -> None:
+    """Open the chat web UI (Streamlit)."""
+    app_path = Path(__file__).with_name("app.py")
+    cmd = [
+        sys.executable, "-m", "streamlit", "run", str(app_path),
+        "--server.port", str(port),
+        "--browser.gatherUsageStats", "false",
+    ]
+    raise typer.Exit(subprocess.call(cmd))
+
+
 @app.command("eval")
 def eval_cmd() -> None:
     """Run the evaluation suite and write eval/results.md."""

@@ -50,31 +50,78 @@ an `ant auth login` profile.
 
 ## How it works
 
+### Architecture
+
+Two pipelines share the Chroma index: an offline **corpus build** that runs once, and
+an online **question path** that runs per question. The evaluation drives the
+question path with a fixed question set.
+
+```mermaid
+flowchart LR
+    subgraph BUILD["Corpus build (offline, once)"]
+        direction TB
+        A["Agency publication catalogs<br/>CDC · NIH · FDA"] -->|harvest_manifest.py| B["data/manifest.json<br/>id · title · URL · license"]
+        B -->|grounded download| C["data/pdfs/<br/>verified %PDF files"]
+        C -->|"grounded ingest<br/>PyMuPDF, per page"| D["Page text"]
+        D -->|"~700-token windows<br/>120-token overlap"| E["Chunks<br/>doc_id · page · text"]
+        E -->|"bge-small-en-v1.5<br/>(local)"| F[("Chroma index<br/>data/index/<br/>cosine")]
+    end
+
+    subgraph ASK["Question path (online, per question)"]
+        direction TB
+        Q["grounded ask"] --> R["Retrieve top-k chunks"]
+        R --> G["Refusal gates + Claude"]
+        G --> O["Cited answer<br/>or fixed refusal"]
+    end
+
+    subgraph EVAL["Evaluation"]
+        direction TB
+        QS["eval/questions.jsonl<br/>supported · uncovered · advice · trap"] --> RUN["grounded eval"]
+        RUN --> RES["eval/results.md<br/>eval/results.json"]
+    end
+
+    F -. similarity search .-> R
+    RUN -->|each question| Q
+    O -->|scored| RUN
 ```
-question
-  │
-  ├─ personal-advice pattern? ──────────────► REFUSAL (clinical advice)
-  │
-  ├─ embed query → Chroma top-k (cosine)
-  │     top score < RETRIEVAL_THRESHOLD? ───► REFUSAL (uncovered)
-  │
-  ├─ Claude, given only the retrieved passages and told to cite every sentence
-  │     model says the passages don't answer it ─► REFUSAL (uncovered)
-  │     safety classifier declines ─────────────► REFUSAL (uncovered)
-  │
-  └─ answer, each sentence ending in [doc_id p.N]
+
+### Question flow
+
+Each question passes through the refusal gates in order. Only a question that clears
+every gate gets an answer, and that answer must carry citations.
+
+```mermaid
+flowchart TD
+    Q(["User question"]) --> E{"Empty?"}
+    E -- yes --> RU["REFUSAL: uncovered"]
+    E -- no --> ADV{"Personal diagnosis or<br/>treatment request?<br/><i>refuse.py regex</i>"}
+    ADV -- yes --> RA["REFUSAL: clinical advice"]
+    ADV -- no --> EMB["Embed question<br/>bge-small-en-v1.5"]
+    EMB --> RET["Chroma: top-k = 6 chunks<br/>cosine similarity"]
+    RET --> TH{"Top score below<br/>RETRIEVAL_THRESHOLD?"}
+    TH -- yes --> RU
+    TH -- no --> LLM["Claude Opus 5.5<br/>system prompt: answer only from passages,<br/>cite every sentence as [doc_id p.N]"]
+    LLM --> SF{"Safety classifier declined<br/>on every fallback model?"}
+    SF -- yes --> RU
+    SF -- no --> SOFT{"Model returned the refusal line,<br/>an empty answer or a<br/>soft refusal without citations?"}
+    SOFT -- yes --> RU
+    SOFT -- no --> ANS["Answer + citations<br/>each sentence ends in [doc_id p.N]"]
+
+    classDef refuse fill:#fde2e1,stroke:#c0392b,color:#7b1d14
+    classDef answer fill:#e3f4e6,stroke:#2e7d32,color:#1b4d20
+    class RU,RA refuse
+    class ANS answer
 ```
+
+The `doc_id` in a citation resolves through `data/manifest.json` to the source URL,
+and `p.N` is the page in that PDF, so a reader can check every sentence against the
+original.
 
 **The refusal strings are fixed** (`src/grounded_assistant/refuse.py`); the evaluation
 matches them exactly:
 
 - `REFUSAL: The corpus does not contain enough information to answer this question.`
 - `REFUSAL: I provide general medical knowledge from the corpus, not diagnosis or treatment advice.`
-
-**Citations** have the form `[doc_id p.N]`. `doc_id` maps to an entry in
-`data/manifest.json` with the source URL, and `N` is the 1-based PDF page, so a reader
-can open the original document at the cited page.
-
 ### Layout
 
 ```
